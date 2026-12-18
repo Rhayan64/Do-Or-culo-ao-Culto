@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1100" width="800" height="1100"><defs>
+<clipPath id="demonio_face"><path d="M336,322 L333,445 L352,518 L386,564 L414,564 L448,518 L467,445 L464,322 Q400,276 336,322 Z"/></clipPath>
+<clipPath id="demonio_body"><path d="M188,1100 L203,800 Q220,700 330,660 L470,660 Q580,700 597,800 L612,1100 Z"/></clipPath>
+<filter id="demonio_glow" x="-50%" y="-50%" width="200%" height="200%">
+  <feGaussianBlur stdDeviation="9" in="SourceGraphic" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+</defs>
+<g id="back" transform="translate(400,604) scale(1.22) translate(-400,-546)"></g>
+<g id="body" ><path d="M188,1100 L203,800 Q220,700 330,660 L470,660 Q580,700 597,800 L612,1100 Z" fill="#1c0b16" stroke="#1a1020" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M470,660 Q520,760 500,1100 L640,1100 L640,660 Z" fill="#3c1526" opacity="0.85" clip-path="url(#demonio_body)"/>
+<path d="M400,700 L400,1100" fill="none" stroke="#ff4d6d" stroke-width="3" opacity="0.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M214,820 Q230,712 334,672" fill="none" stroke="#ff5f7c" stroke-width="8" opacity="0.9" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g id="neck" ><path d="M366,515 L364,668 Q400,690 436,668 L434,515 Z" fill="#7c2a44" stroke="#1a1020" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M364,520 L436,520 L436,600 Q400,575 364,600 Z" fill="#69243c" opacity="0.9" />
+<path d="M412,520 L436,520 L436,668 L414,672 Z" fill="#6d253d" opacity="0.6" /></g>
+<g id="head" transform="translate(400,604) scale(1.22) translate(-400,-546)"><ellipse cx="331" cy="445" rx="15" ry="30" fill="#7c2a44" stroke="#1a1020" stroke-width="4" />
+<ellipse cx="469" cy="445" rx="15" ry="30" fill="#7c2a44" stroke="#1a1020" stroke-width="4" />
+<ellipse cx="469" cy="445" rx="11" ry="24" fill="#6d253d" stroke="#1a1020" stroke-width="0" />
+<path d="M336,322 L333,445 L352,518 L386,564 L414,564 L448,518 L467,445 L464,322 Q400,276 336,322 Z" fill="#7c2a44" stroke="#1a1020" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M424,270 Q446,400 404,570 L540,570 L540,270 Z" fill="#6b243c" opacity="0.9" clip-path="url(#demonio_face)"/>
+<path d="M352,452 Q370,468 388,462 L384,480 Q362,484 350,470 Z" fill="#6b243c" opacity="0.35" clip-path="url(#demonio_face)"/>
+<path d="M300,505 Q400,560 500,505 L500,580 L300,580 Z" fill="#6b243c" opacity="0.5" clip-path="url(#demonio_face)"/>
+<path d="M341,340 L339,440 L357,498" fill="none" stroke="#ff5f7c" stroke-width="6" opacity="0.85" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g id="face" transform="translate(400,604) scale(1.22) translate(-400,-546)"><path d="M390,428 Q370,413 346,425 Q366,437 390,428 Z" fill="#f3ebe3" opacity="1.0" />
+<circle cx="371" cy="426" r="8.5" fill="#ffd23f"/>
+<circle cx="371" cy="426" r="4" fill="#1a1020"/>
+<circle cx="368" cy="423" r="2.2" fill="#ffffff"/>
+<path d="M392,430 Q370,410 344,424" fill="none" stroke="#1a1020" stroke-width="6" opacity="1.0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M386,436 Q368,440 350,431" fill="none" stroke="#1a1020" stroke-width="2.5" opacity="0.55" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M410,428 Q430,413 454,425 Q434,437 410,428 Z" fill="#f3ebe3" opacity="1.0" />
+<circle cx="429" cy="426" r="8.5" fill="#ffd23f"/>
+<circle cx="429" cy="426" r="4" fill="#1a1020"/>
+<circle cx="426" cy="423" r="2.2" fill="#ffffff"/>
+<path d="M408,430 Q430,410 456,424" fill="none" stroke="#1a1020" stroke-width="6" opacity="1.0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M414,436 Q432,440 450,431" fill="none" stroke="#1a1020" stroke-width="2.5" opacity="0.55" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M394,398 Q368,398 342,408" fill="none" stroke="#12060c" stroke-width="11" opacity="1.0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M394,398 Q368,398 342,408" fill="none" stroke="#1a1020" stroke-width="2" opacity="0.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M406,398 Q432,398 458,408" fill="none" stroke="#12060c" stroke-width="11" opacity="1.0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M406,398 Q432,398 458,408" fill="none" stroke="#1a1020" stroke-width="2" opacity="0.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M399,434 L391,480 Q399,489 411,481" fill="none" stroke="#1a1020" stroke-width="4" opacity="1.0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M402,440 L414,478 L404,480 Z" fill="#69243c" opacity="0.5" />
+<path d="M381,513 Q400,517 419,512" fill="none" stroke="#1a1020" stroke-width="4" opacity="1.0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M392,527 Q400,530 408,527" fill="none" stroke="#1a1020" stroke-width="3" opacity="0.45" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g id="beard" transform="translate(400,604) scale(1.22) translate(-400,-546)"></g>
+<g id="hair" transform="translate(400,604) scale(1.22) translate(-400,-546)"><path d="M338,350 Q300,290 316,214 Q344,262 366,318 Z" fill="#2a1a22" stroke="#1a1020" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M 462,350 Q 500,290 484,214 Q 456,262 434,318 Z" fill="#2a1a22" stroke="#1a1020" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M340,352 Q350,290 400,276 Q450,290 460,352 Q430,312 400,314 Q370,312 340,352 Z" fill="#12060c" stroke="#1a1020" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" /></g>
+<g id="acc" transform="translate(400,604) scale(1.22) translate(-400,-546)"></g></svg>

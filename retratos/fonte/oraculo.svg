@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1100" width="800" height="1100"><defs>
+<clipPath id="oraculo_face"><path d="M338,335 Q333,440 352,500 Q378,546 400,549 Q422,546 448,500 Q467,440 462,335 Q400,288 338,335 Z"/></clipPath>
+<clipPath id="oraculo_body"><path d="M188,1100 L203,800 Q220,700 330,660 L470,660 Q580,700 597,800 L612,1100 Z"/></clipPath>
+<filter id="oraculo_glow" x="-50%" y="-50%" width="200%" height="200%">
+  <feGaussianBlur stdDeviation="9" in="SourceGraphic" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+</defs>
+<g id="back" transform="translate(400,604) scale(1.22) translate(-400,-546)"></g>
+<g id="body" ><path d="M188,1100 L203,800 Q220,700 330,660 L470,660 Q580,700 597,800 L612,1100 Z" fill="#10243a" stroke="#1a1020" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M470,660 Q520,760 500,1100 L640,1100 L640,660 Z" fill="#23354d" opacity="0.85" clip-path="url(#oraculo_body)"/>
+<path d="M400,700 L400,1100" fill="none" stroke="#7fd6ff" stroke-width="3" opacity="0.7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M300,760 L500,760 M290,860 L510,860" fill="none" stroke="#7fd6ff" stroke-width="3" opacity="0.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M214,820 Q230,712 334,672" fill="none" stroke="#8cdaff" stroke-width="8" opacity="0.9" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g id="neck" ><path d="M366,515 L364,668 Q400,690 436,668 L434,515 Z" fill="#aee6ff" stroke="#1a1020" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M364,520 L436,520 L436,600 Q400,575 364,600 Z" fill="#7094ae" opacity="0.9" />
+<path d="M412,520 L436,520 L436,668 L414,672 Z" fill="#7ca5be" opacity="0.6" /></g>
+<g id="head" transform="translate(400,604) scale(1.22) translate(-400,-546)"><ellipse cx="331" cy="445" rx="15" ry="30" fill="#aee6ff" stroke="#1a1020" stroke-width="4" />
+<ellipse cx="469" cy="445" rx="15" ry="30" fill="#aee6ff" stroke="#1a1020" stroke-width="4" />
+<ellipse cx="469" cy="445" rx="11" ry="24" fill="#7ca5be" stroke="#1a1020" stroke-width="0" />
+<path d="M338,335 Q333,440 352,500 Q378,546 400,549 Q422,546 448,500 Q467,440 462,335 Q400,288 338,335 Z" fill="#aee6ff" stroke="#1a1020" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M424,270 Q446,400 404,570 L540,570 L540,270 Z" fill="#769db6" opacity="0.9" clip-path="url(#oraculo_face)"/>
+<path d="M352,452 Q370,468 388,462 L384,480 Q362,484 350,470 Z" fill="#769db6" opacity="0.35" clip-path="url(#oraculo_face)"/>
+<path d="M300,505 Q400,560 500,505 L500,580 L300,580 Z" fill="#769db6" opacity="0.5" clip-path="url(#oraculo_face)"/>
+<path d="M341,340 L339,440 L357,498" fill="none" stroke="#8cdaff" stroke-width="6" opacity="0.85" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g id="face" transform="translate(400,604) scale(1.22) translate(-400,-546)"><path d="M390,428 Q370,413 346,425 Q366,437 390,428 Z" fill="#f3ebe3" opacity="1.0" />
+<circle cx="371" cy="426" r="8.5" fill="#0b3a5a"/>
+<circle cx="371" cy="426" r="4" fill="#1a1020"/>
+<circle cx="368" cy="423" r="2.2" fill="#ffffff"/>
+<path d="M392,430 Q370,410 344,424" fill="none" stroke="#1a1020" stroke-width="6" opacity="1.0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M386,436 Q368,440 350,431" fill="none" stroke="#1a1020" stroke-width="2.5" opacity="0.55" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M410,428 Q430,413 454,425 Q434,437 410,428 Z" fill="#f3ebe3" opacity="1.0" />
+<circle cx="429" cy="426" r="8.5" fill="#0b3a5a"/>
+<circle cx="429" cy="426" r="4" fill="#1a1020"/>
+<circle cx="426" cy="423" r="2.2" fill="#ffffff"/>
+<path d="M408,430 Q430,410 456,424" fill="none" stroke="#1a1020" stroke-width="6" opacity="1.0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M414,436 Q432,440 450,431" fill="none" stroke="#1a1020" stroke-width="2.5" opacity="0.55" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M394,404 Q368,392 342,400" fill="none" stroke="#7fd6ff" stroke-width="7" opacity="1.0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M394,404 Q368,392 342,400" fill="none" stroke="#1a1020" stroke-width="2" opacity="0.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M406,404 Q432,392 458,400" fill="none" stroke="#7fd6ff" stroke-width="7" opacity="1.0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M406,404 Q432,392 458,400" fill="none" stroke="#1a1020" stroke-width="2" opacity="0.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M399,434 L391,480 Q399,489 411,481" fill="none" stroke="#1a1020" stroke-width="4" opacity="1.0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M402,440 L414,478 L404,480 Z" fill="#7094ae" opacity="0.5" />
+<path d="M381,513 Q400,517 419,512" fill="none" stroke="#1a1020" stroke-width="4" opacity="1.0" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M392,527 Q400,530 408,527" fill="none" stroke="#1a1020" stroke-width="3" opacity="0.45" stroke-linecap="round" stroke-linejoin="round" /></g>
+<g id="beard" transform="translate(400,604) scale(1.22) translate(-400,-546)"></g>
+<g id="hair" transform="translate(400,604) scale(1.22) translate(-400,-546)"><path d="M322,420 Q310,270 400,250 Q490,270 478,420 Q470,330 400,318 Q330,330 322,420 Z" fill="#10243a" stroke="#1a1020" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M390,330 Q400,318 410,330 Q400,342 390,330 Z" fill="#e8fbff" stroke="#1a1020" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" /></g>
+<g id="acc" transform="translate(400,604) scale(1.22) translate(-400,-546)"></g></svg>
